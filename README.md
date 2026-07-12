@@ -2,6 +2,10 @@
 
 Control your mouse cursor with a gamepad on Linux.
 
+<p align="center">
+  <img src="snes-controller.png" alt="Generic wireless SNES-style USB gamepad with its USB dongle and cable" width="420">
+</p>
+
 `gamepad-mouse` is a tiny, dependency-light daemon that reads a gamepad through
 `evdev` and emits mouse movement, clicks, and scroll through a virtual `uinput`
 device. Because the output happens at the **kernel input layer**, it works the
