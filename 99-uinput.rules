@@ -1,0 +1,6 @@
+# Optional: only needed if you run gamepad-mouse.py as a normal user instead
+# of as root. Grants the "input" group read/write access to /dev/uinput.
+# After installing this rule, add your user to the input group:
+#     sudo usermod -aG input "$USER"
+# then log out and back in.
+KERNEL=="uinput", GROUP="input", MODE="0660", OPTIONS+="static_node=uinput"
